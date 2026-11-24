@@ -11,5 +11,6 @@ A workspace for study and research.
 
 </div>
 
-Locus is being designed as a desktop workspace for reading books and papers, taking handwritten or typed notes,
-and connecting ideas across your study materials.
+Locus is being designed as a desktop workspace for reading books and papers, taking handwritten or typed notes, and connecting ideas across your study materials.
+
+[Development](docs/development.md) · [Designs](docs/designs/SITEMAP.md)

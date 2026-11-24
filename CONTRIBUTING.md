@@ -17,8 +17,7 @@ A maintainer may ask about any part of a contribution during review. A pull requ
 
 ## Before starting
 
-Start with the [developer documentation](docs/index.md) for setup and architecture.
-The standalone public site is in [`website/`](website/README.md).
+Start with [Development](docs/development.md) for setup and the [design index](docs/designs/SITEMAP.md) for architecture. The standalone public site is in [`website/`](website/README.md).
 
 Read [Progress & plans](https://locus.hyperoot.dev/roadmap/) for the planned scope and current implementation status.
 
@@ -50,8 +49,7 @@ or replace maintainer approval; you remain responsible for the contribution unde
 
 ## Set up the project
 
-Follow [build and release guide](docs/releasing.md) to install Mise, configure the project tools, and set up Git hooks.
-Fork the repository unless you have write access, then verify the environment:
+Follow [Development setup](docs/development.md#setup) to install Mise, configure the project tools, and set up Git hooks. Fork the repository unless you have write access, then verify the environment:
 
 ```bash
 mise doctor
