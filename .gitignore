@@ -193,3 +193,6 @@ next-env.d.ts
 /packages/src-tauri/gen/
 /packages/src-nextjs/public/pdfjs/
 /packages/src-nextjs/public/excalidraw/
+
+# Generated EGM working artifacts
+/work/egm/
